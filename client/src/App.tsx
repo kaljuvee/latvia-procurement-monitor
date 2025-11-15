@@ -7,6 +7,7 @@ import { ThemeProvider } from "./contexts/ThemeContext";
 import Home from "./pages/Home";
 import ProcurementList from "./pages/ProcurementList";
 import ProcurementDetail from "./pages/ProcurementDetail";
+import Analytics from "./pages/Analytics";
 
 function Router() {
   return (
@@ -14,6 +15,7 @@ function Router() {
       <Route path={"/"} component={Home} />
       <Route path={"/procurements"} component={ProcurementList} />
       <Route path={"/procurement/:id"} component={ProcurementDetail} />
+      <Route path={"/analytics"} component={Analytics} />
       <Route path={"/404"} component={NotFound} />
       <Route component={NotFound} />
     </Switch>

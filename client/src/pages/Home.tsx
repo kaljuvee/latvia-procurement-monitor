@@ -83,6 +83,12 @@ export default function Home() {
                   Browse Procurements
                 </Link>
               </Button>
+              <Button asChild size="lg" variant="outline">
+                <Link href="/analytics">
+                  <TrendingUp className="mr-2 h-5 w-5" />
+                  View Analytics
+                </Link>
+              </Button>
             </div>
           </div>
         </div>
